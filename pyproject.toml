@@ -1,0 +1,13 @@
+[project]
+name = "alke_web_base"
+version = "0.1.0"
+description = "Django project with core application"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0",
+    "whitenoise>=6.6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
